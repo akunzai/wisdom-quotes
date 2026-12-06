@@ -31,6 +31,10 @@ Run via `bun run`:
 | Type check & build  | `bun run build`                                                                    |
 | Browser & E2E tests | `bun run preview --port 4322 --host 127.0.0.1 &` then `./scripts/browser-tests.sh` |
 
+**A flaky test gets its cause fixed.** A sleep, a retry until green, or a
+skip only hides it. Where the cause cannot be found, delete the test and say
+why in the request, so the gap is on the record rather than in the suite.
+
 ## Human prerequisites
 
 None. `node` and `bun` are managed via `mise`.
